@@ -34,6 +34,8 @@ Completed capstone evaluating whether public evidence supports a limited communi
 **[View the full project](projects/google-data-analytics-capstone/README.md)**  
 **[View the final presentation (PDF)](projects/google-data-analytics-capstone/reports/google-data-analytics-capstone-presentation.pdf)**
 
+![Core-device repair outcomes: 79.2% fixed or repairable](assets/capstone-repair-outcomes.png)
+
 Key methods and tools include weighted survey analysis, Python, pandas, PowerShell-assisted CSV inspection and querying, SQL validation in BigQuery, Open Repair data analysis, EPA WARM scenario modeling, Tableau, and PowerPoint.
 
 ## Tools
