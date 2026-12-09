@@ -59,3 +59,7 @@ Key methods and tools include weighted survey analysis, Python, pandas, PowerShe
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/aaron-spoonts-3661ab31a/
+
+## License
+
+Original code is [MIT](LICENSE) and original documents/visualizations are [CC BY 4.0](LICENSE); third-party datasets (NTIA, Open Repair Alliance, and cited public sources) retain their original licenses.
